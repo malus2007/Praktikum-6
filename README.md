@@ -1,7 +1,7 @@
 # Praktikum 6 PHP – Berto Store
 
-- Nama: Berto Malus
-- **NIM:** [Isi NIM kamu]
+- Nama: Donatus Berto Malus
+- NIM: 2501020063
 
 Akun Uji
 
